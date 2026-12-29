@@ -28,7 +28,7 @@
       <h1>นโยบายความเป็นส่วนตัว (Privacy Policy)</h1>
       <div class="meta">
         แอปพลิเคชัน: <strong>EV in 1</strong> (ให้บริการเฉพาะประเทศไทย) ·
-        มีผลบังคับใช้ตั้งแต่วันที่: <strong>22 พฤศจิกายน 2569 (2026-11-22)</strong> ·
+        มีผลบังคับใช้ตั้งแต่วันที่: <strong>14 ธันวาคม 2569 (2026-12-14)</strong> ·
         ติดต่อผู้ควบคุมข้อมูลส่วนบุคคล: <a href="mailto:tokoshi_ope@hotmail.com">tokoshi_ope@hotmail.com</a>
       </div>
 
@@ -56,8 +56,8 @@
           </tr>
           <tr>
             <td>พิกัดตำแหน่งที่ตั้ง (Location — เฉพาะขณะใช้งานแอป)</td>
-            <td>ใช้แสดงตำแหน่งของคุณบน Google Maps และคำนวณระยะทางไปยังสถานีชาร์จใกล้เคียงในประเทศไทย (ไม่ขอสิทธิ์ Background Location)</td>
-            <td><strong>ไม่ส่งหรือบันทึกประวัติ GPS บนเซิร์ฟเวอร์ของเรา</strong> (Google Maps SDK ประมวลผลการแสดงผลแผนที่ตามนโยบายของ Google)</td>
+            <td>ใช้แสดงตำแหน่งของคุณบนแผนที่ภายในแอป (Apple Maps บน iOS เวอร์ชัน 1.0.1+/1.1.0+ และ Google Maps บน iOS เวอร์ชัน 1.0.0 และ Android) และคำนวณระยะทางไปยังสถานีชาร์จใกล้เคียงในประเทศไทย (ไม่ขอสิทธิ์ Background Location)</td>
+            <td><strong>ไม่ส่งหรือบันทึกประวัติ GPS บนเซิร์ฟเวอร์ของเรา</strong> (Apple Maps / Google Maps ประมวลผลการแสดงผลแผนที่ตามนโยบายความเป็นส่วนตัวของผู้ให้บริการแต่ละราย)</td>
           </tr>
           <tr>
             <td>รุ่นรถ EV, หัวชาร์จที่เลือก, สถานีโปรด และตัวกรอง</td>
@@ -80,7 +80,8 @@
 
       <h2>2. การใช้บริการบุคคลที่สาม (Third-Party Services)</h2>
       <ul>
-        <li><strong>Google Maps SDK (Google LLC):</strong> ใช้แสดงผลแผนที่ภายในแอปและเปิดแอป Google Maps สำหรับนำทาง การใช้งานแผนที่เป็นไปตาม <a href="https://policies.google.com/privacy" rel="noopener noreferrer">นโยบายความเป็นส่วนตัวของ Google</a></li>
+        <li><strong>Apple Maps (MapKit — Apple Inc.):</strong> ใช้แสดงผลแผนที่ภายในแอปบน iOS เวอร์ชัน 1.0.1+/1.1.0+ เป็นต้นไป การใช้งานแผนที่เป็นไปตาม <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">นโยบายความเป็นส่วนตัวของ Apple</a></li>
+        <li><strong>Google Maps (Google LLC):</strong> ใช้แสดงผลแผนที่ภายในแอปบน iOS เวอร์ชัน 1.0.0 และ Android รวมถึงการเปิดแอปหรือลิงก์ Google Maps ภายนอกเพื่อนำทาง การใช้งานเป็นไปตาม <a href="https://policies.google.com/privacy" rel="noopener noreferrer">นโยบายความเป็นส่วนตัวของ Google</a></li>
         <li><strong>Supabase (PostgreSQL &amp; Storage CDN):</strong> ใช้ให้บริการไฟล์ Snapshot ข้อมูลสถานี/ราคาประเทศไทยแบบอ่านอย่างเดียว และจัดเก็บรายงานสถานะชุมชนแบบนิรนามพร้อมมาตรการควบคุมสิทธิ์ระดับแถว (Row Level Security)</li>
         <li><strong>แอปพลิเคชันของผู้ให้บริการสถานีชาร์จ (CPO Apps) และ App Store / Google Play:</strong> เมื่อคุณกดปุ่มเปิดแอปเจ้าของสถานีเพื่อไปชาร์จต่อ คุณจะออกจาก EV in 1 ไปยังแอปหรือหน้าร้านค้าของผู้ให้บริการรายนั้น ซึ่งอยู่ภายใต้นโยบายความเป็นส่วนตัวของค่ายนั้นๆ</li>
       </ul>
@@ -115,7 +116,8 @@
         <strong>EV in 1</strong> is a Thailand-only EV charging price comparison app (4-wheel EVs).
         Version 1.0 requires <strong>no user account or login</strong> and collects <strong>no personally identifiable information (PII)</strong>.
         Vehicle profiles and favorites are stored locally on-device. Location permission (<em>When In Use</em> only) is used solely
-        on-device for Google Maps display and nearby distance sorting; GPS coordinates are never stored on our servers.
+        on-device for in-app map display (Apple Maps / MapKit on iOS v1.0.1+/v1.1.0+; Google Maps on iOS v1.0.0 and Android)
+        and nearby distance sorting; external turn-by-turn navigation opens Google Maps; GPS coordinates are never stored on our servers.
         Optional community station reports and anonymous CPO handoff counts contain no user identity and use one-way SHA-256 hashes
         solely for anti-spam rate limiting. Contact &amp; PDPA inquiries: <a href="mailto:tokoshi_ope@hotmail.com">tokoshi_ope@hotmail.com</a>.
       </p>
